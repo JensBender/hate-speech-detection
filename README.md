@@ -15,7 +15,6 @@ Implemented a hate speech detector for social media comments using deep learning
     <a href="#about-the-project">About The Project</a>
     <ul>
       <li><a href="#summary">Summary</a></li>
-      <li><a href="#built-with">Built With</a></li>
     </ul>
   </li>
   <li>
@@ -74,17 +73,17 @@ Implemented a hate speech detector for social media comments using deep learning
 + Models: The fine-tuned BERT model demonstrated superior performance (78.0% accuracy) compared to the SimpleRNN (66.3%) and LSTM (70.7%) models.
 + Deployment: The fine-tuned BERT model was prepared for production by integrating it into a web application and an API endpoint.
 
-### Built With
-* [![TensorFlow][TensorFlow-badge]][TensorFlow-url]
-* [![scikit-learn][scikit-learn-badge]][scikit-learn-url]
-* [![NumPy][NumPy-badge]][NumPy-url]
-* [![Pandas][Pandas-badge]][Pandas-url]
-* [![Matplotlib][Matplotlib-badge]][Matplotlib-url]
-* [![Flask][Flask-badge]][Flask-url]
-* [![Python][Python-badge]][Python-url]
-* [![Spyder][Spyder-badge]][Spyder-url]
-* ![HTML5][HTML5-badge]
-* ![CSS3][CSS3-badge]
+🛠️ **Built With**  
+[![TensorFlow][TensorFlow-badge]][TensorFlow-url]
+[![scikit-learn][scikit-learn-badge]][scikit-learn-url]
+[![NumPy][NumPy-badge]][NumPy-url]
+[![Pandas][Pandas-badge]][Pandas-url]
+[![Matplotlib][Matplotlib-badge]][Matplotlib-url]<br>
+[![Flask][Flask-badge]][Flask-url]
+[![Python][Python-badge]][Python-url]
+[![Spyder][Spyder-badge]][Spyder-url]
+![HTML5][HTML5-badge]
+![CSS3][CSS3-badge]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
