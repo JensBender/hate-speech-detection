@@ -81,7 +81,6 @@ Implemented a hate speech detector for social media comments using deep learning
 [![Matplotlib][Matplotlib-badge]][Matplotlib-url]<br>
 [![Flask][Flask-badge]][Flask-url]
 [![Python][Python-badge]][Python-url]
-[![Spyder][Spyder-badge]][Spyder-url]
 ![HTML5][HTML5-badge]
 ![CSS3][CSS3-badge]
 
@@ -350,7 +349,5 @@ Early stopping metric: Accuracy
 [Flask-url]: https://flask.palletsprojects.com/en/2.3.x/
 [Python-badge]: https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54
 [Python-url]: https://www.python.org/
-[Spyder-badge]: https://img.shields.io/badge/Spyder-838485?style=for-the-badge&logo=spyder%20ide&logoColor=maroon
-[Spyder-url]: https://www.spyder-ide.org/
 [HTML5-badge]: https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white
 [CSS3-badge]: https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white
